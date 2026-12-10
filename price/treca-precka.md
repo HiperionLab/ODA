@@ -34,7 +34,9 @@ Sutradan ujutru čuo je kako merdevine stružu po zidu kuće. Otac je već doneo
 
 Sin uze crep pod mišku. Na trećoj prečki pomeri nogu malo udesno, tamo gde je drvo bilo suvo. Kad je stigao do strehe, otac se dole već bio namestio kako je nekad stajala baka.
 
-Dok je nameštao crep, setio se široke stege kraj prozora u radionici. Tu bi bio njegov sto. Pogledao je dole. Odavde je prvi put video koliko mu je otac osedeo na temenu. Steglo ga je u grlu. Drug će ga večeras opet pitati može li da računa na njega.
+Setio se kako mu je baka jednom, dok su tako čekali pod dudom, pokazala udubljenje u zemlji kraj kuće. „Tu je i moj otac spuštao merdevine. A mene je moj deda učio gde da stanem da mu ne pada malter za vrat.“ Kao dečak smejao se tome da je i baka imala dedu. Sad mu pade na pamet koliko se njih pre njega popelo do te strehe i koliko ih je odozdo pridržalo merdevine čim čuju da ih neko izvlači iz šupe. Od svih njih on je upamtio samo bakine ruke. A evo ga sad gore.
+
+Dok je nameštao crep, setio se široke stege kraj prozora u radionici. Tu bi bio njegov sto. Pogledao je dole. Odavde je prvi put video koliko mu je otac osedeo na temenu. Majka je izašla do praga i zaklonila oči od sunca da ga vidi. Jednog dana sići će s tog krova, a u dvorištu neće biti ni nje ni oca. Steglo ga je u grlu. Ako ode u grad, moraće da smisli kako da bude uz njih. A ako ostane, i tada će morati ponekad da ostavi posao i sedne s njima dok su još tu. Drug će ga večeras opet pitati može li da računa na njega.
 
 — Je l’ legao? — doviknu otac.
 
